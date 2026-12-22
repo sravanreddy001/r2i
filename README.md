@@ -4,7 +4,7 @@ An interactive, thoroughly researched **United States → India** permanent relo
 
 ## Live Interactive Guide
 👉 **Read the full interactive web edition (with live search, persona filter, expandable deep-dives, and persistent checklists):**  
-**https://sravanreddy001.github.io/r2i-playbook/**
+**https://sravanreddy001.github.io/r2i/**
 
 *(Prefer plain Markdown? Read [r2i.md](r2i.md) directly.)*
 
