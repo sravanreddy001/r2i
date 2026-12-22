@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') || 'light dark';
+    } catch (e) {}
+  </script>
+  <title>Return to India (R2I) — Complete 2026 Playbook</title>
+  <meta name="description" content="Complete, interactive US-to-India permanent relocation playbook updated for 2026 tax, banking, Ireland UCITS ETF, Tello eSIM, health insurance, and baggage rules.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-profile="all">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       Sticky Top Chrome Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" id="drawer-open" class="icon-btn drawer-trigger" aria-label="Open table of contents" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">R2I</span>
+        <span class="brand-text">Return to India Playbook</span>
+        <span class="brand-year">2026</span>
+      </a>
+
+      <div class="search-box" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <label for="guide-search" class="sr-only">Search playbook</label>
+        <input id="guide-search" type="search" placeholder="Search Ireland ETFs, Tello, 401k, Gold, HSA..." autocomplete="off">
+        <span class="search-meta">
+          <span id="search-count" class="search-count" aria-live="polite"></span>
+          <kbd id="search-kbd" class="search-kbd">/</kbd>
+          <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+        </span>
+      </div>
+
+      <div class="header-actions">
+        <a href="#sec-8" class="icon-btn progress-pill" title="Jump to interactive checklist">
+          <span aria-hidden="true">&#10003;</span>
+          <span id="header-progress-count">0/19</span>
+          <span class="progress-text-full">done</span>
+        </a>
+
+        <button type="button" id="theme-toggle" class="icon-btn theme-toggle" aria-label="Toggle color theme">
+          <span class="icon-moon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="icon-sun" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       Mobile Swipeable Navigation Drawer (<dialog> Modern Web Pattern)
+       ====================================================================== -->
+  <dialog class="drawer" id="mobile-drawer" aria-label="Table of contents">
+    <div class="drawer-scroller">
+      <div class="drawer-sheet">
+        <div class="drawer-top">
+          <strong>Contents</strong>
+          <button type="button" id="drawer-close" class="icon-btn" aria-label="Close contents" autofocus>&times;</button>
+        </div>
+        <nav class="toc-nav" aria-label="Mobile section navigation">
+          <a href="#sec-1"><span class="toc-num">01</span> Sequencing &amp; Timeline</a>
+          <a href="#sec-2"><span class="toc-num">02</span> Banks, Brokers &amp; FEMA</a>
+          <a href="#sec-3"><span class="toc-num">03</span> US Phone, 2FA &amp; Digital</a>
+          <a href="#sec-4"><span class="toc-num">04</span> Ireland UCITS &amp; Estate Tax</a>
+          <a href="#sec-5"><span class="toc-num">05</span> Taxes, RNOR, 401k &amp; Kids</a>
+          <a href="#sec-6"><span class="toc-num">06</span> Passive Income in India</a>
+          <a href="#sec-7"><span class="toc-num">07</span> Health, Baggage, Gold &amp; Life</a>
+          <a href="#sec-8"><span class="toc-num">08</span> Top 15 Reddit Gotchas</a>
+        </nav>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ======================================================================
+       Editorial Hero & Persona Filter
+       ====================================================================== -->
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span>US &rarr; India Relocation Manual</span>
+        <span>&bull;</span>
+        <span>Audited for Late-2026 Laws</span>
+      </div>
+      <h1>Return to India (R2I) — Complete 2026 Playbook</h1>
+      <p class="hero-lead">
+        A thorough, easy-to-scan handbook for US-based families planning a permanent move back to India.
+        Start with each chapter&rsquo;s <strong>At-a-Glance TL;DR</strong>, then open any deep-dive for exact legal rules, execution steps, and checklists.
+      </p>
+
+      <div class="stat-strip">
+        <div class="stat-card">
+          <div class="stat-label">India Income-tax Act, 2025</div>
+          <div class="stat-value">Section 158 / Form 40</div>
+          <div class="stat-sub">Effective Apr 2026 &mdash; replaces Sec 89A / Form 10-EE for 401(k)/IRA deferral</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">US OBBBA (2025) Rules</div>
+          <div class="stat-value">0% Digital Remittance</div>
+          <div class="stat-sub">Bank/card transfers exempt; $15M US Citizen vs. $60k NRA estate cliff</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">India Health Insurance</div>
+          <div class="stat-value">0% GST &bull; 3-Yr PED Cap</div>
+          <div class="stat-sub">Cut from 18% to 0% (Sept 2025) + 5-yr IRDAI moratorium lock</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Baggage Rules, 2026</div>
+          <div class="stat-value">40g / 20g Gold &bull; &#8377;7.5L TR</div>
+          <div class="stat-sub">Weight-only gold allowance (no rupee cap) + &#8377;75k general allowance</div>
+        </div>
+      </div>
+
+      <div class="profile-bar" role="region" aria-label="Highlight sections by citizenship track">
+        <span class="profile-label">Highlight My Track:</span>
+        <div class="profile-pills">
+          <button type="button" class="pill-btn" data-profile-choice="all" aria-pressed="true">All Readers</button>
+          <button type="button" class="pill-btn" data-profile-choice="h1b" aria-pressed="false">H-1B / Indian Citizen</button>
+          <button type="button" class="pill-btn" data-profile-choice="us-citizen" aria-pressed="false">US Citizen / Green Card</button>
+          <button type="button" class="pill-btn" data-profile-choice="mixed" aria-pressed="false">Mixed-Citizenship Family</button>
+        </div>
+        <span id="profile-hint" class="profile-hint">Showing all tracks equally.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       Two-Column Editorial Layout (Sticky TOC + Main Chapters)
+       ====================================================================== -->
+  <div class="page-shell">
+    <aside class="toc-sidebar" aria-label="Guide navigation">
+      <div class="toc-heading">Playbook Chapters</div>
+      <nav class="toc-nav">
+        <a href="#sec-1"><span class="toc-num">01</span> Sequencing &amp; Timeline</a>
+        <a href="#sec-2"><span class="toc-num">02</span> Financial Convergence</a>
+        <a href="#sec-3"><span class="toc-num">03</span> US Phone, 2FA &amp; Digital</a>
+        <a href="#sec-4"><span class="toc-num">04</span> Ireland UCITS &amp; Estate Tax</a>
+        <a href="#sec-5"><span class="toc-num">05</span> Taxes, RNOR &amp; Retirement</a>
+        <a href="#sec-6"><span class="toc-num">06</span> Passive Income in India</a>
+        <a href="#sec-7"><span class="toc-num">07</span> Health, Baggage, Gold &amp; Life</a>
+        <a href="#sec-8"><span class="toc-num">08</span> Top 15 Reddit Gotchas</a>
+      </nav>
+
+      <div class="toc-tools">
+        <button type="button" id="expand-all-global" class="toc-tool-btn">
+          <span>Deep-Read Mode (Expand All)</span><span aria-hidden="true">+</span>
+        </button>
+        <button type="button" id="collapse-all-global" class="toc-tool-btn">
+          <span>Skim Mode (Collapse All)</span><span aria-hidden="true">&minus;</span>
+        </button>
+        <button type="button" id="print-guide" class="toc-tool-btn">
+          <span>Print / Save as PDF</span><span aria-hidden="true">&#9113;</span>
+        </button>
+        <a href="10-shareable-r2i-guide-for-friends.md" class="toc-tool-btn" style="text-decoration:none;">
+          <span>Raw Markdown Version</span><span aria-hidden="true">&nearr;</span>
+        </a>
+      </div>
+    </aside>
+
+    <main id="main-content" class="content-col">
+      <div id="search-empty" class="search-empty" hidden>
+        <strong>No matching chapters found.</strong> Try searching for <code>Ireland</code>, <code>Tello</code>, <code>401k</code>, <code>HSA</code>, <code>Gold</code>, <code>PFIC</code>, <code>529</code>, or <code>CIBIL</code>.
+      </div>
+
+      <!-- ==================================================================
+           CHAPTER 1: SEQUENCING & EXECUTION TIMELINE
+           ================================================================== -->
+      <section id="sec-1" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 01 &bull; Master Order</div>
+          <h2>The Golden Rule of Sequencing &amp; Execution Timeline</h2>
+          <p class="chapter-subtitle">Order matters more than speed. Certain accounts, SIM ports, and sales become 10&times; harder or impossible the moment you leave US soil.</p>
+        </div>
+
+        <div class="callout warning">
+          <div class="callout-title">Golden Rule of R2I Ordering</div>
+          Everything requiring <strong>US residency, a US cellular tower, or physical presence in the US</strong> &mdash; consolidating brokerages via ACATS, porting US phone numbers to an eSIM and testing Wi-Fi OTPs, selling a US primary home before becoming an NRA, obtaining Secretary of State apostilles, and completing US medical/dental work &mdash; <strong>MUST happen before boarding your flight to India.</strong>
+        </div>
+
+        <div class="accordion-bar">
+          <h3>7-Phase Relocation Roadmap</h3>
+          <button type="button" class="toggle-all-btn" data-target-group="timeline-group" aria-expanded="false">
+            <span class="lbl-expand">Expand all phases</span>
+            <span class="lbl-collapse">Collapse all phases</span>
+          </button>
+        </div>
+
+        <div id="timeline-group" class="timeline">
+          <details class="timeline-step" open>
+            <summary>
+              <span>Phase 1 &mdash; Foundation &amp; Early Clocks</span>
+              <span class="summary-meta">12&ndash;18 Months Out</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Verify RNOR Math:</strong> Pull passport stamps &amp; CBP <code>I-94</code> history for the past 7&ndash;10 Indian Tax Years (Apr&ndash;Mar) to confirm 2 vs. 3 RNOR years.</li>
+                <li><strong>Check US Social Security Credits:</strong> Confirm <strong>40 credits</strong> (~10 yrs US work) on <code>ssa.gov</code> so Indian citizens can collect indefinitely in India (SSA Country List 4).</li>
+                <li><strong>Buy Personal Indian Health Insurance NOW:</strong> Lock in clean underwriting at <strong>0% GST</strong> (Sept 2025 reform) to burn 12&ndash;15 months of the 3-year PED wait before landing!</li>
+                <li><strong>Book a Senior Cross-Border CPA/CA Strategy Call:</strong> Validate Dual-Status vs. MFJ, 401(k) ECI vs. IRA, HSA extraction, US home timing, and mixed-citizenship guardrails.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="timeline-step">
+            <summary>
+              <span>Phase 2 &mdash; Financial Convergence</span>
+              <span class="summary-meta">6&ndash;12 Months Out</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Open India-Friendly US Accounts:</strong> Open <code>IBKR US LLC</code> (and optional <code>Fidelity HSA</code> / <code>SDFCU</code>) while you still hold a US address and W-2 income.</li>
+                <li><strong>ACATS Transfer In-Kind (0% Tax):</strong> Move 100% of Robinhood, Vanguard retail, Webull, Robo-Advisors, and tastytrade holdings into IBKR / Schwab. Clear crypto, options &amp; margin first!</li>
+                <li><strong>Prune US Banks &amp; Credit Cards:</strong> Reroute autopays to 1&ndash;2 keeper US checking accounts, pull <code>AnnualCreditReport.com</code>, downgrade old fee cards to $0 AF, and close online-only HYSAs.</li>
+                <li><strong>Stop Buying US Mutual Funds &amp; Pause Mega Backdoor Roth:</strong> Direct new US buys into broad ETFs (never UCITS yet!).</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="timeline-step">
+            <summary>
+              <span>Phase 3 &mdash; Schools, US Home, OCI &amp; Legal Prep</span>
+              <span class="summary-meta">4&ndash;7 Months Out</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Indian School Admissions:</strong> Peak window for IB/IGCSE schools (6&ndash;8 months ahead of June&ndash;Aug term); verify 2nd/3rd language tracks for US-raised kids!</li>
+                <li><strong>OCI Cards &amp; Passports:</strong> Apply for OCI &ge;6 months out via VFS Global (renew minor US passports first if expiring within 2&ndash;3 yrs!).</li>
+                <li><strong>US Home Sale Prep:</strong> List 2&ndash;3 months pre-departure to close <em>before</em> leaving (locks $250k/$500k Sec 121 exclusion &amp; avoids 15% FIRPTA withholding!).</li>
+                <li><strong>Estate &amp; Beneficiaries:</strong> Update Primary/Contingent Beneficiaries on every US account, confirm US Term Life covers India residency (IRC &sect;2105(a)), and draft/update US Will + guardianship.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="timeline-step">
+            <summary>
+              <span>Phase 4 &mdash; ON US SOIL Final Sprint!</span>
+              <span class="summary-meta">1&ndash;3 Months Out</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Port US Number to Tello eSIM (6&ndash;8 Wks Out):</strong> Unlock phones, port while on US cellular towers, set E911, and run the <strong>Airplane Mode + Wi-Fi OTP Test</strong> with real US banks!</li>
+                <li><strong>US Address, Cards &amp; Credit Freeze:</strong> Switch to 100% paperless, update US banks to a trusted family/friend residential address, start USPS forwarding, replace cards expiring within 12 mos, and <strong>freeze Equifax, Experian &amp; TransUnion</strong>.</li>
+                <li><strong>Apostilles, Medical &amp; Vehicles:</strong> Get Secretary of State apostilles (US birth/marriage certs), finish US physicals/dental/vision + 90-day Rx, get AAA IDP, sell US cars &amp; 110V appliances, and prorate final-year HSA contributions!</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="timeline-step">
+            <summary>
+              <span>Phase 5 &mdash; Move Month &amp; First 90 Days in India</span>
+              <span class="summary-meta">Arrival &rarr; Day 90</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Customs &amp; Carry-On Binder:</strong> Carry all vital docs &amp; jewelry in hand baggage; follow Baggage Rules 2026 (save &#8377;7.5L TR for port clearance via <code>Form CBD-II</code> if shipping cargo!).</li>
+                <li><strong>FEMA Day-1 Bank Conversion:</strong> Promptly redesignate Indian NRE/NRO savings accounts &rarr; Resident Savings (optional RFC account) and start Demat/MF Resident KYC in Month 1 (expect 3&ndash;6 wk KRA freeze).</li>
+                <li><strong>Local Setup Sprint:</strong> Activate Jio/Airtel SIM + Cross-SIM calling for Tello, bootstrap Indian <strong>CIBIL score</strong> (Amex Global Transfer + FD-backed card), apply for Indian Smart Card DL within 90 days, load DigiLocker/mParivahan, and submit US B1/B2 visa applications early!</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="timeline-step">
+            <summary>
+              <span>Phase 6 &mdash; RNOR Golden Window</span>
+              <span class="summary-meta">2&ndash;3 Indian Tax Years</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Jan 1 of First Full NRA Calendar Year (Non-US Citizens):</strong> File <code>Form W-8BEN</code> on IBKR / Schwab Intl / Fidelity.</li>
+                <li><strong>0% US + 0% India Capital Gains Reset &amp; Ireland UCITS Shift:</strong> Sell appreciated US stocks/ETFs tax-free and transition &gt;$60k into London-listed Ireland Accumulating UCITS ETFs (<code>VWRA</code>/<code>CSPX</code>) inside IBKR!</li>
+                <li><strong>HSA Zero-Tax Sweep &amp; Pre-ROR Cleanup:</strong> Reimburse family US + India medical receipts tax-free during RNOR (file Form 1040-NR + 8889) and reset internal ETF cost basis inside Fidelity HSA before ROR starts!</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="timeline-step">
+            <summary>
+              <span>Phase 7 &mdash; Entering ROR (Worldwide Taxation in India)</span>
+              <span class="summary-meta">Post-RNOR</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Mandatory First-ROR Election:</strong> File <strong>Section 158 / Form 40</strong> (<em>Income-tax Act, 2025</em> &mdash; formerly Sec 89A / Form 10-EE) before the ITR due date to defer Indian tax on US 401(k)/Traditional IRA growth until withdrawal!</li>
+                <li><strong>Annual Foreign Asset Compliance:</strong> File complete <strong>Schedule FA</strong> (Calendar Year Jan&ndash;Dec peak/closing values &mdash; strict Black Money Act penalties!), <strong>Schedule FSI</strong>, and <strong>Form 67</strong> (Foreign Tax Credits).</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 2: FINANCIAL INSTITUTIONS CONVERGENCE
+           ================================================================== -->
+      <section id="sec-2" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 02 &bull; Banking, Brokerages &amp; FEMA</div>
+          <h2>Financial Institutions Convergence (US &amp; India)</h2>
+          <p class="chapter-subtitle">Consolidate into India-resident-friendly custodians 6&ndash;12 months pre-move without triggering capital gains taxes or hurting your FICO score.</p>
+        </div>
+
+        <div class="tldr-box">
+          <div class="tldr-title">At-a-Glance Summary</div>
+          <ul>
+            <li><strong>Brokerages:</strong> Converge taxable assets into <strong>IBKR US LLC</strong> and/or <strong>Charles Schwab</strong> via <strong>ACATS in-kind (0% tax)</strong>; keep existing retirement at <strong>Fidelity</strong>; exit Robinhood, Vanguard retail, Webull &amp; Robo-Advisors.</li>
+            <li><strong>Banks &amp; Credit Score:</strong> Closing banks/brokerages has <strong>0-point FICO impact</strong>. Keep Chase/BofA (+ optional SDFCU/BFSFCU) using a trusted US residential address (never a CMRA!); close Schwab Bank Checking, Fidelity CMA &amp; online HYSAs.</li>
+            <li><strong>FEMA &amp; Remittances:</strong> Digital bank/card transfers to India pay <strong>0% US OBBBA tax</strong>. <strong>FEMA Sec 6(4)</strong> protects pre-existing US assets forever, while Indian NRE/NRO accounts must convert to Resident promptly upon arrival.</li>
+          </ul>
+        </div>
+
+        <h3>A. US Brokerages &mdash; Keep vs. Exit (Verified 2025&ndash;2026 Policies)</h3>
+        <div tabindex="0" role="region" aria-label="US brokerages for India residents" class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Institution</th>
+                <th scope="col">Verdict</th>
+                <th scope="col">Verified Policy &amp; Key Catch</th>
+                <th scope="col">Action Before Leaving US</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Interactive Brokers (IBKR US LLC)</th>
+                <td data-label="Verdict"><span class="badge good">#1 Top Choice</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">Officially supports India addresses with <code>Form W-8BEN</code> + Indian PAN. Lowest FX spreads. <strong>Unique edge for non-US citizens:</strong> lets you buy London-listed <strong>Ireland UCITS ETFs</strong> (<code>VWRA</code>/<code>CSPX</code>) post-move to eliminate 40% US Estate Tax &gt;$60k. <em>(Keep <code>IBKR US LLC</code>; <code>IBKR India</code> is NSE/BSE only.)</em></td>
+                <td data-label="Action Before Leaving US"><strong>Open while still in the US.</strong> ACATS taxable stocks/ETFs here before moving.</td>
+              </tr>
+              <tr>
+                <th scope="row">Charles Schwab</th>
+                <td data-label="Verdict"><span class="badge good">Strong Keeper</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">Converts smoothly to <strong>Schwab One International</strong> ($25k min typical). Trade US stocks/ETFs (no <em>new</em> US mutual funds). <strong>CATCH:</strong> Converting <strong>closes Schwab Bank Investor Checking</strong>!</td>
+                <td data-label="Action Before Leaving US">Keep brokerage; move checking cash to Chase/BofA/credit union <em>before</em> converting.</td>
+              </tr>
+              <tr>
+                <th scope="row">Fidelity</th>
+                <td data-label="Verdict"><span class="badge teal">Keep Retirement</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">Allows keeping <strong>existing</strong> 401(k), Rollover IRA, Roth IRA, HSA &amp; legacy brokerage from India (cannot open <em>new</em> accounts abroad; ETFs fine, no new US mutual funds). <strong>CATCH:</strong> <strong>Fidelity CMA</strong> restricts/closes on permanent foreign addresses.</td>
+                <td data-label="Action Before Leaving US">Keep existing 401(k)/IRA/HSA; link US checking ACH before leaving; exit CMA.</td>
+              </tr>
+              <tr>
+                <th scope="row">tastytrade</th>
+                <td data-label="Verdict"><span class="badge warn">Cash-Only in India</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">Supports India residents via <code>W-8BEN</code> + PAN, <strong>BUT strictly Individual Cash Accounts ONLY (NO margin or margin-based spreads!)</strong>. US-situs assets only (no Ireland UCITS), $45 intl wire fee, and overseas options trigger FEMA/India tax friction.</td>
+                <td data-label="Action Before Leaving US">Close options/margin and <strong>ACATS in-kind &rarr; IBKR</strong> (or email <code>accounts@tastytrade.com</code> to convert to Cash if keeping &lt;$60k).</td>
+              </tr>
+              <tr>
+                <th scope="row">Vanguard (Retail)</th>
+                <td data-label="Verdict"><span class="badge bad">Exit</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">Strictly enforces US residency on retail brokerages &amp; IRAs; forces restriction/closure on Indian addresses. <em>(Active employer-sponsored institutional 401(k) plans are distinct &mdash; verify plan rules.)</em></td>
+                <td data-label="Action Before Leaving US"><strong>ACATS transfer OUT in-kind</strong> (0% tax) to IBKR, Schwab, or Fidelity before departing.</td>
+              </tr>
+              <tr>
+                <th scope="row">Robinhood / Webull / SoFi / M1 / Robo-Advisors</th>
+                <td data-label="Verdict"><span class="badge bad">Exit</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">US-resident-only retail apps; foreign IP logins or address changes trigger freezes/liquidation warnings. Automated tax-loss harvesting causes cross-border wash-sale headaches.</td>
+                <td data-label="Action Before Leaving US"><strong>Clear crypto, open options &amp; margin first</strong> (they block ACATS!), then <strong>ACATS OUT in-kind</strong> (0% tax); close empty accounts.</td>
+              </tr>
+              <tr>
+                <th scope="row">Employer Equity Portals (E*TRADE / MS / Schwab)</th>
+                <td data-label="Verdict"><span class="badge info">Sweep Shares</span></td>
+                <td data-label="Verified Policy &amp; Key Catch">Allow vested shares to stay or wire out, though wire fees and UI friction vary.</td>
+                <td data-label="Action Before Leaving US">Sweep vested shares periodically to IBKR/Schwab; keep login + TOTP/eSIM 2FA active for unvested RSUs.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout info">
+          <div class="callout-title">Two Golden Brokerage Rules Before Moving</div>
+          <strong>1. Always ACATS in-kind (0% tax):</strong> Never sell appreciated shares to cash just to change brokers.<br>
+          <strong>2. Stop buying US Mutual Funds:</strong> Non-US residents are blocked from buying <em>new</em> US mutual funds (existing ones are hold/sell-only). Direct all new US buys into broad ETFs (<code>VTI</code>/<code>VOO</code>/<code>VXUS</code>) &mdash; and <strong>never</strong> buy UCITS ETFs while still a US tax resident!
+        </div>
+
+        <h3>B. Master &ldquo;Open &rarr; Consolidate &rarr; Close&rdquo; Blueprint (Zero-FICO-Impact Order!)</h3>
+        <div class="callout success">
+          <div class="callout-title">Credit-Score Myth-Buster</div>
+          Closing or consolidating <strong>US checking, savings, HYSAs, brokerages, IRAs, and HSAs has ZERO (0-point) impact on your US FICO score!</strong> Only credit cards and loans report to credit bureaus. Follow these 4 steps (6&ndash;12 months pre-move) to keep FICO <strong>780&ndash;820+</strong> cleanly:
+        </div>
+
+        <ul class="checklist-list" style="margin-block-end: 1.4rem;">
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-check-id="step-open">
+              <span class="check-body">
+                <span class="check-title">Step 1 &mdash; OPEN While Still a US Resident:</span>
+                <code>IBKR US LLC</code> (for each adult if needed), <strong>$0-fee Fidelity HSA</strong>, optional expat credit union (<strong>SDFCU</strong> &mdash; skip if you already hold <strong>BFSFCU</strong>!), <strong>Personal Indian Health Insurance</strong> (0% GST), and <strong>Tello US eSIM</strong> (1&ndash;2 mos pre-flight, ON US SOIL).
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-check-id="step-consolidate">
+              <span class="check-body">
+                <span class="check-title">Step 2 &mdash; CONSOLIDATE &amp; MIGRATE (0% Tax, 0-Point FICO):</span>
+                Clear crypto/options/margin first, then <strong>ACATS in-kind</strong> Robinhood, Vanguard retail, Webull, Robo-Advisors &amp; tastytrade &rarr; IBKR/Schwab; consolidate loose IRAs &amp; HSAs at Fidelity/Schwab (keep India-friendly employer 401(k)s in-plan!); reroute direct deposits, mortgage, autopays &amp; brokerage ACH links to your <strong>1&ndash;2 keeper US checking accounts</strong> and verify for 1 full billing cycle.
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-check-id="step-cards">
+              <span class="check-body">
+                <span class="check-title">Step 3 &mdash; PRUNE CREDIT CARDS (Zero-FICO-Impact Rules):</span>
+                Pull free weekly reports at <code>AnnualCreditReport.com</code> to spot forgotten store cards; <strong>Product Change (downgrade)</strong> old/high-limit fee cards to $0 AF (keeps open date &amp; credit limit intact = <strong>0-point FICO hit!</strong>); keep 2&ndash;3 anchors (oldest $0 AF + $0 AF/$0 FTF card + optional $0 AF Amex for <strong>Amex Global Transfer</strong>) on tiny $1&ndash;$6/mo autopays; redeem points for move flights, pay balances to $0 (&lt;5% utilization; closed cards still age on FICO for <strong>10 years!</strong>), and close remaining fee &amp; store cards.
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-check-id="step-close">
+              <span class="check-body">
+                <span class="check-title">Step 4 &mdash; CLOSE CLEANLY Before Leaving (Simplifies Future Schedule FA!):</span>
+                Shut empty Robinhood/Vanguard/Robo/tastytrade accounts, <strong>Schwab Bank Checking</strong>, <strong>Fidelity CMA</strong>, and online-only HYSAs (Ally, Marcus, Discover, SoFi, Capital One 360) plus duplicate Chase/BofA savings. Save final 1099s &amp; closure letters. Upon landing in India, promptly convert <strong>NRE &amp; NRO &rarr; Resident Savings</strong>!
+              </span>
+            </label>
+          </li>
+        </ul>
+
+        <div class="accordion-bar">
+          <h3>Deep-Dives: Banks, US Addresses, OBBBA Remittances &amp; FEMA</h3>
+          <button type="button" class="toggle-all-btn" data-target-group="sec2-accordions" aria-expanded="false">
+            <span class="lbl-expand">Expand all</span>
+            <span class="lbl-collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div id="sec2-accordions" class="accordion">
+          <details class="card-details">
+            <summary>
+              <span>US Checking Backups, CMRA Virtual Mailbox Trap &amp; Amex Global Transfer</span>
+              <span class="summary-meta">Banks &amp; Address</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Keeper US Checking (2&ndash;3 Max):</strong> Keep 1&ndash;2 already-open national banks (<strong>Chase / BofA</strong>) maintaining fee-waiver minimums (note: foreign-IP fraud locks can occasionally require a physical US branch visit). Add an expat-friendly credit union &mdash; <strong>SDFCU</strong> or <strong>BFSFCU</strong> (if already a member) &mdash; both legally accept permanent Indian residential addresses!</li>
+                <li><strong>US Mailing Address vs. CMRA Trap:</strong> Use a <strong>trusted family member or close friend&rsquo;s permanent US residential address</strong> for Chase, BofA, US credit cards, USPS forwarding, and Tello E911. <strong>NEVER use a Virtual Mailbox / CMRA</strong> (iPostal1, Anytime Mailbox, Traveling Mailbox) for Chase, Capital One, or Amex &mdash; automated USPS CMRA databases trigger Patriot Act freezes! Use your actual Indian address on IBKR, Schwab Intl, Fidelity, SDFCU/BFSFCU, and IRS <code>W-8BEN</code>/<code>1040-NR</code>.</li>
+                <li><strong>Card Expiration &amp; Amex Bonus:</strong> Request early replacement cards 2&ndash;3 months pre-flight for any card expiring within 12 months. Holding a US Amex unlocks <strong>Amex Global Transfer</strong> to get an Indian Amex card immediately after landing (zero Indian CIBIL needed!).</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>US &rarr; India Remittance Rules: 2026 OBBBA 1% Excise Tax Exemption</span>
+              <span class="summary-meta">0% Digital Wires</span>
+            </summary>
+            <div class="details-body">
+              <p>Under the US <strong>One Big Beautiful Bill Act (OBBBA, 2025)</strong> (<code>IRC &sect;4475</code>, effective Jan 1, 2026), a <strong>1% federal remittance excise tax</strong> applies <strong>ONLY</strong> to transfers funded via physical <strong>cash, money orders, or cashier&rsquo;s checks</strong> at physical remittance counters.</p>
+              <p><strong>0% EXEMPT:</strong> All digital transfers funded from a <strong>US bank account (ACH / Wire) or US debit/credit card</strong> &mdash; including <strong>Direct Bank Wires, IBKR Wires, Wise, and Remitly</strong>!</p>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>India FEMA Rules: Section 6(4) Shield vs. Day-1 &ldquo;Intent to Reside&rdquo;</span>
+              <span class="summary-meta">FEMA Compliance</span>
+            </summary>
+            <div class="details-body">
+              <ol>
+                <li><strong>FEMA Section 6(4) + RBI Circular No. 90 (Your Shield for US Assets):</strong> You are <strong>100% legally permitted</strong> to keep, hold, sell, and reinvest pre-existing US bank accounts, brokerages, stocks/ETFs, 401(k)s, IRAs, and US real estate after becoming an Indian Resident. Reinvesting pre-existing offshore funds does <strong>NOT</strong> count against India&rsquo;s $250,000/yr LRS cap and attracts <strong>0% Indian TCS</strong>! (Only <em>new</em> funds remitted outward from India use LRS/TCS.)</li>
+                <li><strong>FEMA &ldquo;Intent to Reside&rdquo; (Immediate on Day 1 &mdash; NOT 182 Days!):</strong> The day you return permanently, visit your Indian bank(s) within 1&ndash;3 months with passport, arrival stamp, PAN &amp; local address proof to convert <strong>NRE &amp; NRO savings &rarr; Resident Savings</strong> (earning tax-free NRE interest after permanent return violates FEMA &amp; Income Tax law!).</li>
+                <li><strong>FCNR, RFC, Demat &amp; EPF/PPF:</strong> FCNR FDs may run to natural maturity, then move to INR or an <strong>RFC (Resident Foreign Currency) account</strong> (RFC interest is <strong>tax-free in India during RNOR!</strong>). Update Indian Demat/MF KYC from NRI &rarr; Resident, locate/merge old <strong>EPF / UAN</strong> accounts, and continue existing <strong>PPF</strong> as Resident <em>(US Persons: PPF interest is taxable on US Form 1040 &amp; reportable on FBAR!)</em>.</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 3: US PHONE NUMBERS, 2FA & DIGITAL LIFE
+           ================================================================== -->
+      <section id="sec-3" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 03 &bull; Access &amp; Security</div>
+          <h2>US Phone Numbers, 2FA/OTP &amp; Digital Life</h2>
+          <p class="chapter-subtitle">Your US mobile number is the master key to Chase, BofA, Fidelity, Schwab, IBKR, IRS (<code>ID.me</code>), and SSA (<code>Login.gov</code>). Test everything on US soil!</p>
+        </div>
+
+        <div class="tldr-box">
+          <div class="tldr-title">At-a-Glance Summary</div>
+          <ul>
+            <li><strong>Gold Standard:</strong> Port primary US number(s) to <strong>Tello eSIM (~$5&ndash;$6/mo)</strong> <strong>6&ndash;8 weeks BEFORE flying</strong> (requires US cellular tower activation!), set E911, and pass the <strong>Airplane Mode + Wi-Fi OTP Test</strong> before boarding.</li>
+            <li><strong>Do Not Rely On:</strong> <strong>Google Voice</strong> (VoIP blocked by major US banks) or <strong>Google Fi</strong> (suspends international roaming after ~90 days).</li>
+            <li><strong>Digital Hygiene:</strong> Keep your US Apple ID/Google Play intact and add a <strong>secondary India-region account</strong> for Indian apps; freeze all 3 US credit bureaus; switch to TOTP/Passkeys + shared password manager.</li>
+          </ul>
+        </div>
+
+        <h3>US Phone Provider Comparison (2026 Verified)</h3>
+        <div tabindex="0" role="region" aria-label="US phone providers for living in India" class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Provider</th>
+                <th scope="col">Cost</th>
+                <th scope="col">Bank SMS 2FA?</th>
+                <th scope="col">Long-Term India Reliability</th>
+                <th scope="col">Verdict</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Tello (eSIM)</th>
+                <td data-label="Cost">~$5&ndash;$6/mo</td>
+                <td data-label="Bank SMS 2FA?"><span class="badge good">YES (Real Mobile)</span></td>
+                <td data-label="Long-Term India Reliability">Best via Wi-Fi Calling + Cross-SIM Data Switching over Jio/Airtel 5G. <strong>MUST activate on a US tower first!</strong></td>
+                <td data-label="Verdict"><span class="badge good">#1 Recommended</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Ultra Mobile PayGo</th>
+                <td data-label="Cost">~$3/mo</td>
+                <td data-label="Bank SMS 2FA?"><span class="badge good">YES (Real Mobile)</span></td>
+                <td data-label="Long-Term India Reliability">Mixed in 2025&ndash;26; harder to buy SIM, stricter overseas enforcement than Tello.</td>
+                <td data-label="Verdict"><span class="badge warn">Budget Backup</span></td>
+              </tr>
+              <tr>
+                <th scope="row">US Mobile</th>
+                <td data-label="Cost">~$8&ndash;$10/mo</td>
+                <td data-label="Bank SMS 2FA?"><span class="badge good">YES (Real Mobile)</span></td>
+                <td data-label="Long-Term India Reliability">Reliable Wi-Fi Calling (requires in-US activation).</td>
+                <td data-label="Verdict"><span class="badge info">Solid Backup</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Google Voice</th>
+                <td data-label="Cost">$20 one-time</td>
+                <td data-label="Bank SMS 2FA?"><span class="badge bad">NO (VoIP)</span></td>
+                <td data-label="Long-Term India Reliability">Chase, BofA, Fidelity &amp; Zelle routinely reject VoIP numbers. Great over Wi-Fi for friends/contacts.</td>
+                <td data-label="Verdict"><span class="badge warn">Secondary Line Only</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Google Fi</th>
+                <td data-label="Cost">~$20+/mo</td>
+                <td data-label="Bank SMS 2FA?"><span class="badge good">YES</span></td>
+                <td data-label="Long-Term India Reliability"><strong>Suspends international roaming after ~90 consecutive days abroad!</strong></td>
+                <td data-label="Verdict"><span class="badge bad">Do Not Use</span></td>
+              </tr>
+              <tr>
+                <th scope="row">AT&amp;T / Verizon / T-Mobile Postpaid</th>
+                <td data-label="Cost">$50&ndash;$90+/mo</td>
+                <td data-label="Bank SMS 2FA?"><span class="badge good">YES</span></td>
+                <td data-label="Long-Term India Reliability">Expensive; prolonged overseas roaming triggers line termination.</td>
+                <td data-label="Verdict"><span class="badge bad">Port Out to Tello</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="accordion-bar">
+          <h3>Execution Protocols: In-US Porting, 2FA &amp; App Stores</h3>
+          <button type="button" class="toggle-all-btn" data-target-group="sec3-accordions" aria-expanded="false">
+            <span class="lbl-expand">Expand all</span>
+            <span class="lbl-collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div id="sec3-accordions" class="accordion">
+          <details class="card-details">
+            <summary>
+              <span>Mandatory 8-Step In-US Porting &amp; Airplane-Mode OTP Test Protocol</span>
+              <span class="summary-meta">1&ndash;2 Months Out</span>
+            </summary>
+            <div class="details-body">
+              <ol class="step-list">
+                <li><strong>Unlock phones early:</strong> Pay off financed devices and confirm Dual-SIM / Dual-eSIM support.</li>
+                <li><strong>Never cancel your old carrier first:</strong> Grab your Port-Out Account Number + Number Transfer PIN while your line is still active.</li>
+                <li><strong>Port to Tello eSIM while physically on US soil:</strong> Activating a brand-new Tello eSIM from India routinely fails! Make 1 live US call + send 1 SMS on US cellular towers.</li>
+                <li><strong>Set US E911 Address:</strong> Enter your trusted US address in <code>tello.com</code> (Wi-Fi Calling will NOT turn on without E911!). Load a $20 PAYG emergency roaming cushion and set Auto-Pay on a $0 AF US card.</li>
+                <li><strong>Enable Wi-Fi Calling:</strong> Turn Wi-Fi Calling ON for Tello; turn <strong>Data Roaming OFF</strong> before boarding your flight.</li>
+                <li><strong>Run the &ldquo;India Simulation Test&rdquo; BEFORE Boarding:</strong> Turn <strong>Airplane Mode ON &rarr; Wi-Fi ON</strong> &rarr; confirm status bar displays <code>Tello Wi-Fi</code> &rarr; make a call AND trigger real SMS OTPs from Chase, BofA, Schwab, Fidelity, IBKR, and IRS (<code>ID.me</code>)!</li>
+                <li><strong>Day 1 in India (Cross-SIM Trick):</strong> Activate a local <strong>Jio or Airtel SIM</strong> for cellular data and enable <strong>&ldquo;Allow Cellular Data Switching&rdquo; (iPhone)</strong> or <strong>&ldquo;Backup / Cross-SIM Calling&rdquo; (Android)</strong> so Tello routes US calls &amp; OTPs over Indian 5G everywhere!</li>
+                <li><strong>Harden 2FA Beyond SMS:</strong> Enable App Push / TOTP / Passkeys everywhere (<strong>IB Key</strong>, <strong>Schwab/Fidelity Push</strong>, TOTP for <code>ID.me</code>, <code>Login.gov</code>, Gmail, Apple ID), store recovery codes in <strong>1Password / Bitwarden</strong>, and register <strong>2 YubiKeys</strong>.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>Dual-Region App Stores, US Credit Freezes, VPNs &amp; Subscription Reset</span>
+              <span class="summary-meta">Digital Hygiene</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Dual-Region Apple ID / Google Play Setup:</strong> <strong>NEVER switch your primary US Apple ID / Google Account to India</strong> (cancels active US subscriptions &amp; breaks updates to US banking apps!). Keep your US account intact and create a <strong>secondary India-region Apple ID / Google Account</strong> strictly for Indian apps (GPay India, PhonePe, Indian banking, Zerodha, mAadhaar, DigiLocker, Swiggy/Zomato/Blinkit, Uber/Ola, IRCTC, ATITHI Customs).</li>
+                <li><strong>Freeze All 3 US Credit Bureaus:</strong> Place free security freezes at <strong>Equifax, Experian, and TransUnion</strong> before departing; save freeze logins/PINs in your password manager.</li>
+                <li><strong>VPN Caution:</strong> Do <em>not</em> use random commercial VPN IPs to log into US banks (triggers fraud locks!). Logging into IBKR, Schwab Intl, and Fidelity from your clean Indian home IP is expected and safer. Keep a VPN only for US-geoblocked DMV/tax/insurance portals.</li>
+                <li><strong>70%&ndash;85% Cheaper Indian Subscriptions:</strong> Cancel US-only subscriptions and switch YouTube Premium, Spotify, Netflix, Apple One, and Amazon Prime to Indian billing after landing.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 4 (SPOTLIGHT!): THE IRELAND UCITS ETF STRATEGY & US ESTATE TAX
+           ================================================================== -->
+      <section id="sec-4" class="chapter spotlight-chapter" tabindex="-1" data-track="h1b mixed">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 04 &bull; Flagship Deep-Dive (Non-US Citizens Only!)</div>
+          <h2>The &ldquo;Ireland UCITS ETF&rdquo; Strategy &amp; $60k US Estate Tax Cliff</h2>
+          <p class="chapter-subtitle">The single most important &mdash; and most misunderstood &mdash; cross-border wealth strategy for Indian citizens returning permanently from the US.</p>
+        </div>
+
+        <div class="callout info">
+          <div class="callout-title">First &mdash; Clear Up the #1 Misconception</div>
+          Returning-NRI forums constantly recommend <strong>&ldquo;Ireland ETFs.&rdquo;</strong> This has <strong>NOTHING to do with moving to Ireland or opening an Irish bank account!</strong> &ldquo;Ireland&rdquo; is simply the legal <strong>fund domicile</strong> of globally regulated <strong>UCITS ETFs</strong> traded in <strong>USD on the London Stock Exchange</strong> right inside your existing <strong>IBKR US LLC</strong> account.
+        </div>
+
+        <h3>A. Why This Matters: $15M Exemption (US Citizens) vs. $60,000 Cliff (NRAs!)</h3>
+        <p>
+          Under <strong>OBBBA 2025</strong>, US Citizens permanently enjoy a <strong>$15,000,000 ($30M married)</strong> federal estate tax exemption starting in 2026.
+          By stark contrast, <strong>Non-Resident Aliens (Indian Citizens living in India)</strong> receive ONLY a <strong>$60,000 exemption</strong> on <strong>US-situs assets</strong> &mdash; including individual US stocks (<code>AAPL</code>, <code>GOOG</code>, <code>NVDA</code>), US-domiciled ETFs (<code>VOO</code>, <code>VTI</code>, <code>QQQ</code>), US real estate, and US 401(k)/IRAs.
+          Above $60,000, US estate tax climbs rapidly up to <strong>40%</strong>, there is <strong>NO US&ndash;India Estate Tax Treaty</strong>, and US brokers freeze accounts for 9&ndash;18+ months awaiting an IRS <strong>Form 706-NA</strong> Transfer Certificate!
+        </p>
+
+        <div class="vs-grid">
+          <div class="vs-card danger-card">
+            <div class="vs-card-title">
+              <span>Holding US ETFs (<code>VOO</code> / <code>VTI</code>) as an NRA</span>
+              <span class="badge bad">3 Hidden Leaks</span>
+            </div>
+            <ul class="vs-list">
+              <li><strong>US Estate Tax:</strong> 100% US-situs &rarr; up to <strong>40% US Estate Tax</strong> above $60,000 + Form 706-NA account freeze!</li>
+              <li><strong>US Dividend Withholding:</strong> India&ndash;US tax treaty withholds <strong>25%</strong> (or 30% without W-8BEN) on every US dividend.</li>
+              <li><strong>India ROR Tax Drag:</strong> Quarterly dividend payouts are taxed every year in India at your <strong>30%+ income slab</strong>!</li>
+            </ul>
+          </div>
+
+          <div class="vs-card good-card">
+            <div class="vs-card-title">
+              <span>Ireland Accumulating UCITS (<code>VWRA</code> / <code>CSPX</code>)</span>
+              <span class="badge good">All 3 Solved!</span>
+            </div>
+            <ul class="vs-list">
+              <li><strong>0% US Estate Tax:</strong> Ireland-domiciled funds are <strong>non-US-situs</strong> regardless of balance &mdash; zero Form 706-NA probate trap!</li>
+              <li><strong>Only 15% US Dividend Tax:</strong> US&ndash;Ireland treaty cuts internal US dividend withholding from 25%&ndash;30% down to <strong>15% forever</strong>.</li>
+              <li><strong>0% Annual Indian Tax Drag:</strong> <em>Accumulating</em> share classes reinvest dividends automatically &mdash; pay only <strong>12.5% Indian LTCG</strong> (&gt;24 mos) when you actually sell!</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>B. Exact 3-Step Execution Timing (Do NOT Rush the Order!)</h3>
+        <ol class="step-list">
+          <li><strong>Wait Until Jan 1 of Your FIRST Full Calendar Year Outside the US (Full-Year NRA + India RNOR):</strong> Never buy UCITS ETFs during your departure calendar year! Wait until you are indisputably a full-year <strong>US NRA</strong> (&lt;183 days in US), have submitted <code>Form W-8BEN</code> on IBKR, and are still in <strong>India RNOR</strong>.</li>
+          <li><strong>Combine Your 0%/0% Capital Gains Reset + UCITS Shift on IBKR US LLC:</strong> Sell appreciated US stocks/ETFs at <strong>0% US tax (NRA) + 0% India tax (RNOR)</strong>, enable London Stock Exchange (LSE) USD trading permissions in IBKR, and buy <code>VWRA</code> (Vanguard FTSE All-World USD Acc) or <code>CSPX</code> / <code>VUAA</code> (S&amp;P 500 USD Acc). Reinvesting pre-existing USD offshore is 100% protected by <strong>FEMA Section 6(4)</strong> (zero LRS cap, zero Indian TCS!).</li>
+          <li><strong>Hedge Remaining US-Situs 401(k)/IRAs With US Term Life Insurance:</strong> Buy/retain a US Term Life policy <em>before</em> leaving the US &mdash; under <strong>IRC &sect;2105(a)</strong>, US life insurance proceeds paid on an NRA&rsquo;s death are <strong>non-US-situs (0% US Estate Tax!)</strong>, creating instant tax-free liquidity for heirs.</li>
+        </ol>
+
+        <div class="callout danger" data-track="us-citizen mixed">
+          <div class="callout-title">&#128680; ABSOLUTE IRS PFIC RED LINE &mdash; READ TWICE!</div>
+          <strong>NEVER buy Ireland-domiciled UCITS ETFs (or ANY non-US ETF / Indian Mutual Fund):</strong>
+          <ol style="margin: 0.45rem 0 0.45rem; padding-inline-start: 1.25rem;">
+            <li><strong>While you are still a US Tax Resident</strong> (before your first full NRA calendar year), <strong>OR</strong></li>
+            <li><strong>EVER if you are a US Citizen or Green Card holder</strong>, <strong>OR</strong></li>
+            <li><strong>EVER in a US-Citizen child&rsquo;s name or joint account with a US Person!</strong></li>
+          </ol>
+          The IRS classifies all foreign ETFs/mutual funds as <strong>PFICs</strong> &mdash; triggering punitive top-bracket tax + compounding daily interest + complex annual <strong>Form 8621</strong> per fund. <em>(US Citizens already have a $15M US estate exemption &mdash; stick strictly to US-domiciled ETFs like <code>VTI</code>/<code>VOO</code>/<code>VXUS</code>!)</em>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 5: CROSS-BORDER TAXES, RNOR, RETIREMENT & MIXED-CITIZENSHIP
+           ================================================================== -->
+      <section id="sec-5" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 05 &bull; US&ndash;India Tax Architecture (2026 Laws)</div>
+          <h2>RNOR, 401(k)/HSA, Social Security &amp; Mixed-Citizenship Rules</h2>
+          <p class="chapter-subtitle">Navigate India&rsquo;s <em>Income-tax Act, 2025</em>, US departure returns, retirement deferrals, US-citizen kids&rsquo; accounts, and cross-border CPA selection.</p>
+        </div>
+
+        <div class="tldr-box">
+          <div class="tldr-title">At-a-Glance Summary</div>
+          <ul>
+            <li><strong>RNOR Shield (2&ndash;3 Tax Years):</strong> Foreign income &amp; foreign capital gains are <strong>0% taxed in India</strong>. Wait until Jan 1 of the first full NRA year for clean capital gains resets.</li>
+            <li><strong>401(k) vs. Roth vs. HSA:</strong> Hold 401(k)s in-plan (cleaner <code>IRC &sect;864(c)(6)</code> ECI) and file <strong>Section 158 / Form 40</strong> in your first ROR year. Pause Mega Backdoor Roth; extract HSA via US + India medical receipts during RNOR!</li>
+            <li><strong>US-Citizen Kids (Mixed-Citizenship):</strong> Parent-owned offshore UCITS + Indian MFs (in Indian-citizen parents&rsquo; names ONLY!) beats <code>529</code>, <code>UTMA</code>, and <code>Trump Account &sect;530A</code> on India ROR taxes, PFIC, and flexibility.</li>
+          </ul>
+        </div>
+
+        <h3>A. US Retirement &amp; HSA Playbook in India</h3>
+        <div tabindex="0" role="region" aria-label="US retirement accounts in India" class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Account</th>
+                <th scope="col">Best Pre-Move Action</th>
+                <th scope="col">Rules Once Living in India (RNOR &rarr; ROR)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">401(k)</th>
+                <td data-label="Best Pre-Move Action">Keep in low-fee employer plan if India-friendly (Fidelity / Vanguard Institutional); don&rsquo;t blindly roll to an IRA if NRA! Front-load final-year Pre-Tax 401(k) for full employer match.</td>
+                <td data-label="Rules Once Living in India">Preserves cleaner <strong>IRC &sect;864(c)(6) ECI</strong> graduated US brackets post-59&frac12; (vs. 30% flat NRA FDAP; verify DTAA Art. 20(1) for periodic pensions!). Upon becoming <strong>India ROR</strong>, file <strong>Section 158 / Form 40</strong> (<em>Income-tax Act, 2025</em> &mdash; formerly Sec 89A / Form 10-EE) in your <strong>first ROR year before the ITR due date</strong> to defer Indian tax until withdrawal!</td>
+              </tr>
+              <tr>
+                <th scope="row">Traditional / Rollover IRA</th>
+                <td data-label="Best Pre-Move Action">Consolidate at Fidelity or Schwab before leaving (verify clean Form 8606 basis).</td>
+                <td data-label="Rules Once Living in India">Eligible for <strong>Section 158 / Form 40</strong> deferral once ROR. NRA distributions face 30% default US withholding (+10% penalty if &lt;59&frac12;).</td>
+              </tr>
+              <tr>
+                <th scope="row">Roth IRA / Mega Backdoor Roth</th>
+                <td data-label="Best Pre-Move Action"><strong>PAUSE Mega Backdoor Roth</strong> in your final 1&ndash;2 US years! Consolidate existing Roth at Fidelity/Schwab.</td>
+                <td data-label="Rules Once Living in India"><strong>India does NOT recognize Roth tax-free status once ROR!</strong> Internal dividends/gains are not cleanly sheltered under Section 158 &mdash; review restructuring/contribution withdrawal options with your CPA <em>during RNOR</em>.</td>
+              </tr>
+              <tr>
+                <th scope="row">HSA (Health Savings Account)</th>
+                <td data-label="Best Pre-Move Action">Move to <strong>$0-fee Fidelity HSA</strong>; <strong>prorate</strong> final-year contribution strictly to US HDHP months (avoids 6% IRS penalty!). Stop contributing once US HDHP ends!</td>
+                <td data-label="Rules Once Living in India"><strong>No Section 158 deferral in India!</strong> Use the 4-Step Zero-Tax Extraction Playbook below: reimburse US <strong>AND India</strong> medical/dental/vision receipts during RNOR (<strong>0% US tax</strong> via Form 1040-NR + 8889 + <strong>0% India tax</strong>!) and reset internal ETF basis right before ROR starts!</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="accordion-bar">
+          <h3>Deep-Dives: RNOR Math, HSA Extraction, Social Security, US Citizens/GC &amp; CPA Selection</h3>
+          <button type="button" class="toggle-all-btn" data-target-group="sec5-accordions" aria-expanded="false">
+            <span class="lbl-expand">Expand all</span>
+            <span class="lbl-collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div id="sec5-accordions" class="accordion">
+          <details class="card-details" data-track="h1b">
+            <summary>
+              <span>RNOR Math (2 vs. 3 Years), Post-Oct 2 Timing &amp; Dual-Status Departure Return</span>
+              <span class="summary-meta">Residency Calendar</span>
+            </summary>
+            <div class="details-body">
+              <p>India&rsquo;s Tax Year runs <strong>Apr 1 &rarr; Mar 31</strong>. You qualify as <strong>RNOR</strong> (0% India tax on foreign income &amp; foreign capital gains) if you satisfy <strong>EITHER</strong>: (1) NRI in <strong>&ge;9 of the 10 preceding Tax Years</strong>, <strong>OR</strong> (2) total stay in India across the <strong>7 preceding Tax Years &le; 729 days</strong>.</p>
+              <ul>
+                <li><strong>Before vs. After October 2 Move:</strong> Landing <strong>on or after Oct 2</strong> keeps you &lt;182 days in that first Tax Year (staying NRI for Year 0, pushing RNOR to Years 1 &amp; 2 &mdash; watch the <strong>120-day rule</strong> if Indian-sourced income &gt; &#8377;15L and prior 4-yr stay &ge; 365 days!). Landing earlier makes that year RNOR Year 1 &mdash; and you can still unlock a <strong>3rd RNOR Year</strong> if rolling 7-yr India days stay &le; 729!</li>
+                <li><strong>Departure-Year US Return (Dual-Status vs. MFJ):</strong> Leaving mid-year typically triggers the US Substantial Presence Test. Filing a Dual-Status return (1040 + 1040-NR + Residency Termination Statement; under <code>IRC &sect;871(a)(2)</code> NRA stock gains are exempt if &lt;183 days in US) disallows MFJ &amp; the Standard Deduction, and brokers still issue 1099-B under W-9. <strong>CPA consensus:</strong> Model both options and wait until <strong>Jan 1 of the next calendar year</strong> (clean full-year NRA + Form W-8BEN) for your 0%/0% Capital Gains Reset!</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>4-Step HSA Zero-Tax Receipt Extraction &amp; RNOR Cost-Basis Reset</span>
+              <span class="summary-meta">0% US + 0% India Tax</span>
+            </summary>
+            <div class="details-body">
+              <ol class="step-list">
+                <li><strong>Mine ALL Past Receipts Since Your Very First HSA Open Date:</strong> Pull insurer EOBs, MyChart hospital bills, pharmacy logs, dental/vision bills, and CARES Act (2020+) OTC purchases (pain relievers, allergy meds, SPF 15+, contact solution, glasses, BP monitors) for the entire family.</li>
+                <li><strong>Include Qualified Care Paid IN INDIA During RNOR:</strong> <strong>IRS Pub 969 places ZERO geographic restriction!</strong> Indian hospital, doctor, dental, vision, orthodontics/braces, and Rx drugs purchased &amp; consumed in India 100% qualify (keep itemized English receipts + bank/card payment proof + spot USD&ndash;INR rate; health insurance <em>premiums</em> do not qualify).</li>
+                <li><strong>Sweep Cash Out BEFORE India ROR Begins:</strong> Reimburse during RNOR = <strong>0% US tax</strong> (mandatory: file <code>Form 1040-NR</code> + <code>Form 8889</code> matching 1099-SA to Line 15 qualified expenses = $0 tax!) + <strong>0% India tax</strong>!</li>
+                <li><strong>Leftover Remainder Right Before ROR? Reset Cost Basis Inside Fidelity HSA:</strong> Never take a non-qualified withdrawal before age 65 (20% IRS penalty + 30% NRA tax = ~50% haircut!). Instead, <strong>sell &amp; rebuy ETFs INSIDE Fidelity HSA right before RNOR ends</strong> (0% US + 0% India tax!) to lock a fresh Indian cost basis before ROR, then draw against future India care or hold to age 65!</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="card-details" data-track="h1b">
+            <summary>
+              <span>US Social Security in India (40-Credit Rule &amp; SSA Country List 4)</span>
+              <span class="summary-meta">Collect Indefinitely</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>40-Credit Rule (~10 Yrs US Work):</strong> Indian citizens with <strong>&ge;40 credits</strong> can collect US Social Security indefinitely while living in India (India is on <strong>SSA Country List 4</strong>, exempting 40-credit workers from the 6-month Alien Nonpayment cutoff!).</li>
+                <li><strong>No Totalization Agreement:</strong> Indian EPF cannot be merged with US credits. Verify exact credits on <code>ssa.gov</code>, download benefit statements, and enable <code>Login.gov</code> TOTP 2FA before leaving.</li>
+                <li><strong>Spousal / Survivor 5-Year Catch:</strong> A non-US-citizen spouse/dependent claiming auxiliary/survivor benefits abroad must have <strong>lived in the US for &ge;5 years</strong> in that family relationship.</li>
+                <li><strong>Withholding:</strong> NRA Social Security payments generally have <strong>25.5% US tax withheld</strong> (30% &times; 85% taxable portion).</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details" data-track="us-citizen">
+            <summary>
+              <span>US Citizens &amp; Green Card Holders: FBAR/FATCA, PFIC, 2026 Exit Tax &amp; OCI</span>
+              <span class="summary-meta">Track B Rules</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Annual US Filings:</strong> Worldwide <code>Form 1040</code> (Form 1116 Foreign Tax Credit / Form 2555 FEIE), <strong>FBAR (FinCEN 114)</strong> if combined peak Indian accounts exceed <strong>$10,000</strong> on any single day, and <strong>FATCA (Form 8938)</strong>.</li>
+                <li><strong>PFIC Red Line:</strong> <strong>NEVER</strong> hold Indian Mutual Funds, Indian ETFs, ULIPs, Sukanya Samriddhi (SSY), or Ireland UCITS ETFs in a US Person&rsquo;s name (or joint account with a US Person!). Stick to <strong>direct individual Indian stocks</strong>, Indian FDs/bonds, or US-domiciled ETFs (<code>VTI</code>/<code>INDA</code>).</li>
+                <li><strong>Green Card 8-of-15-Year Exit Tax (2026 Verified Numbers):</strong> Moving to India does NOT end US taxation until filing <code>Form I-407</code> + <code>Form 8854</code>. Holding a GC in <strong>8 of the last 15 tax years</strong> triggers Exit Tax (<code>IRC &sect;877A</code>) if Covered Expatriate (<strong>&ge;$2M net worth</strong>, OR <strong>5-yr avg US tax &gt; $211,000 [2026]</strong>, OR failed 5-yr compliance; 2026 gain exclusion = <strong>$910,000</strong>). Decide <em>before</em> Year 8 whether to surrender via I-407 or naturalize + OCI!</li>
+                <li><strong>OCI &amp; Aadhaar:</strong> Apply &ge;6 months pre-move via VFS Global; update passport details online on each minor US passport renewal up to age 20 (physical re-issue once after age 20); eligible for <strong>Aadhaar</strong> after 182 days in India.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details" data-track="mixed us-citizen">
+            <summary>
+              <span>Accounts for a US-Citizen Minor Child Moving to India (Trump Account &sect;530A vs. 529 vs. UTMA)</span>
+              <span class="summary-meta">2026 Comparison</span>
+            </summary>
+            <div class="details-body">
+              <div tabindex="0" role="region" aria-label="Accounts for US citizen child moving to India" class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Account</th>
+                      <th scope="col">Verdict</th>
+                      <th scope="col">US + India Cross-Border Reality</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Parent-Owned IBKR UCITS + Indian MFs <em>(Indian-Citizen Parents)</em></th>
+                      <td data-label="Verdict"><span class="badge good">#1 Best Choice</span></td>
+                      <td data-label="US + India Cross-Border Reality"><strong>Zero PFIC, zero Kiddie Tax, zero Form 709, zero US Estate Tax, 100% flexible</strong> for US/Global/India college! At age 18+: pay US university tuition directly (<strong>0% US Gift Tax</strong>, IRC &sect;2503(e)) OR wire cash gifts as NRA parents (<strong>0% US Gift Tax</strong>; child files informational <code>Form 3520</code> if &gt;$100k/yr; <strong>0% India gift tax</strong>!). List child strictly as <em>nominee/beneficiary</em>, never co-owner.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Trump Account (IRC &sect;530A, OBBBA 2025)</th>
+                      <td data-label="Verdict"><span class="badge warn">Free Money Only</span></td>
+                      <td data-label="US + India Cross-Border Reality"><strong>$1,000 federal seed</strong> is ONLY for US-citizen babies born <strong>Jan 1, 2025 &ndash; Dec 31, 2028</strong> (some &lt;10 kids in ZIPs &lt;$150k median income get $250 Dell grant). Also take any FREE employer <strong>IRC &sect;128 match</strong> (up to $2,500/yr tax-free!). <strong>Skip putting your own post-tax money in if moving to India:</strong> earnings taxed as ordinary income, locked until age 59&frac12; (converts to Trad IRA at 18), lacks automatic annual gift exclusion (Form 709), and lacks clear India Section 158 shelter!</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">US 529 Plan</th>
+                      <td data-label="Verdict"><span class="badge warn">Conditional</span></td>
+                      <td data-label="US + India Cross-Border Reality">US-tax-free only for US/Title IV colleges &mdash; <strong>AND India does NOT recognize 529 tax-free growth once parents turn ROR</strong> (no Sec 158 deferral &rarr; reinvested dividends can be taxed at Indian slabs + Schedule FA!).</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">UTMA / UGMA Custodial</th>
+                      <td data-label="Verdict"><span class="badge bad">Avoid</span></td>
+                      <td data-label="US + India Cross-Border Reality">Triggers US <strong>Kiddie Tax (Form 8615)</strong> + <strong>India minor income clubbing</strong> into parent&rsquo;s 30% Indian slab + Schedule FA + unilateral legal control to child at age 18/21.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Custodial Roth IRA</th>
+                      <td data-label="Verdict"><span class="badge info">Teen Years Only</span></td>
+                      <td data-label="US + India Cross-Border Reality">Unbeatable <em>only</em> once child has genuine <strong>W-2 / earned income</strong> (e.g., summer internship at 16&ndash;18+); cannot fund with parent gifts.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Indian SSY / PPF / Indian MFs in Child&rsquo;s Name</th>
+                      <td data-label="Verdict"><span class="badge bad">Hard NO!</span></td>
+                      <td data-label="US + India Cross-Border Reality"><strong>IRS disaster</strong> for US citizens: PFIC Form 8621 50%&ndash;60% tax trap on MFs; annual US tax + FBAR on SSY/PPF with 0% Foreign Tax Credit!</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>Mandatory India ROR Compliance &amp; How to Screen a Cross-Border CPA</span>
+              <span class="summary-meta">Schedule FA + CPA</span>
+            </summary>
+            <div class="details-body">
+              <p><strong>Once ROR Begins:</strong> Worldwide income is taxable in India (foreign stocks/ETFs held &gt;24 months = <strong>12.5% LTCG</strong> without indexation or &#8377;1.25L exemption; &le;24 months = slab rate). Every year file: (1) <strong>Schedule FA &amp; Schedule FSI</strong> (Calendar Year Jan&ndash;Dec peak/closing values for <em>every</em> foreign account/401k/IRA/HSA/RSU/property &mdash; <strong>Black Money Act</strong> penalties up to &#8377;10L/yr + 30% tax + 3&times; penalty!), (2) <strong>Form 40 (Sec 158)</strong> in first ROR year, and (3) <strong>Form 67</strong> for Foreign Tax Credits.</p>
+              <p><strong>Hiring a Cross-Border US&ndash;India CPA/CA:</strong> Even if an employer provides Big-4 mobility help (Vialto/EY/PwC), corporate vendors focus on corporate W-2/RSUs (often via junior associates), not personal RNOR/UCITS/401k/mixed-citizenship strategy. Expect <strong>$250&ndash;$600</strong> for a 60&ndash;90 min senior partner strategy consult and <strong>$2,000&ndash;$4,500/yr</strong> for transition-year dual filings.</p>
+              <p><strong>3 Screening Questions Before Paying Anyone:</strong></p>
+              <ol>
+                <li><em>Will a named Partner/Principal personally lead our strategy call?</em></li>
+                <li><em>How does India&rsquo;s Income-tax Act, 2025 Section 158 / Form 40 interact with IRC &sect;864(c)(6) ECI on US 401(k)s?</em></li>
+                <li><em>How do you coordinate an NRA Ireland UCITS shift without triggering PFIC for US-citizen family members?</em></li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 6: PASSIVE INCOME-GENERATING INVESTMENTS IN INDIA
+           ================================================================== -->
+      <section id="sec-6" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 06 &bull; Post-Return Portfolio</div>
+          <h2>Passive Income-Generating Investments in India</h2>
+          <p class="chapter-subtitle">A simple, low-maintenance bucketed framework combining tax-efficient INR cash flow with a natural offshore USD currency hedge.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="info-card" data-track="h1b">
+            <div class="info-card-head">
+              <span class="info-card-title">1. Mutual Fund SWPs (Equity / Hybrid)</span>
+              <span class="badge good">Top INR Tax Efficiency</span>
+            </div>
+            <p>Automated monthly redemptions from broad Nifty 50 / Flexi-Cap / Balanced Advantage funds. Only the <em>gain portion</em> is taxed (<strong>12.5% LTCG</strong> &gt;1 yr, &#8377;1.25L/yr exempt!).</p>
+            <p><span class="badge bad">No US Citizens (PFIC!)</span></p>
+          </article>
+
+          <article class="info-card" data-track="h1b">
+            <div class="info-card-head">
+              <span class="info-card-title">2. Arbitrage Funds &amp; RBI T-Bills</span>
+              <span class="badge teal">1&ndash;3 Yr Cash Bucket</span>
+            </div>
+            <p>Low-volatility emergency &amp; near-term spending buffer. <strong>Arbitrage funds</strong> deliver liquid-like stability with <strong>equity taxation</strong> (12.5% LTCG &gt;1 yr vs. 30% FD slab!). <strong>RBI Retail Direct</strong> offers zero-fee sovereign T-Bills &amp; G-Secs.</p>
+            <p><span class="badge warn">Avoid Arbitrage MFs if US Citizen</span></p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-head">
+              <span class="info-card-title">3. Indian REITs &amp; InvITs</span>
+              <span class="badge info">Quarterly Payouts</span>
+            </div>
+            <p>Grade-A commercial offices &amp; power/infra trusts (Embassy, Mindspace, Brookfield REITs; PowerGrid / Indigrid InvITs). Typical ~6%&ndash;8% indicative yields without landlord/tenant headaches. <em>(Verify PFIC rules if US Citizen.)</em></p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-head">
+              <span class="info-card-title">4. Sovereign Fixed Income &amp; SCSS</span>
+              <span class="badge teal">Predictable Income</span>
+            </div>
+            <p>Bank FDs, RBI Floating Rate Savings Bonds, and <strong>Senior Citizen Savings Scheme (SCSS)</strong> for retired parents. Taxed at slab rate &mdash; ideal in lower-bracket retired family members&rsquo; names.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-head">
+              <span class="info-card-title">5. Offshore Global ETFs (FEMA Sec 6(4))</span>
+              <span class="badge good">USD Currency Hedge</span>
+            </div>
+            <p>Natural hedge against ~3%&ndash;4%/yr long-term INR drift. <strong>Non-US Citizens:</strong> Ireland Accumulating UCITS (<code>VWRA</code>/<code>CSPX</code> on IBKR = 0% estate tax, 0% annual Indian dividend drag!). <strong>US Citizens:</strong> US-domiciled ETFs (<code>VTI</code>/<code>VOO</code>).</p>
+          </article>
+
+          <article class="info-card" data-track="us-citizen mixed">
+            <div class="info-card-head">
+              <span class="info-card-title">6. Direct Blue-Chip Indian Stocks</span>
+              <span class="badge good">100% PFIC-Safe!</span>
+            </div>
+            <p>Regular corporate dividends + long-term Indian equity compounding. Individual Indian equities completely avoid IRS mutual-fund PFIC rules &mdash; safe even for US Citizens &amp; Green Card holders!</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 7: HEALTHCARE, HOUSING, 2026 BAGGAGE, GOLD, SHOPPING & FIRST 90 DAYS
+           ================================================================== -->
+      <section id="sec-7" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 07 &bull; Life, Customs &amp; Ground Reality</div>
+          <h2>Healthcare, Housing, Baggage Rules 2026, Gold/Silver &amp; First 90 Days</h2>
+          <p class="chapter-subtitle">Every non-financial pillar &mdash; from 0% GST Indian health insurance and carrying heirloom jewelry without receipts to US shopping traps and the first 90 days on the ground.</p>
+        </div>
+
+        <div class="tldr-box">
+          <div class="tldr-title">At-a-Glance Summary</div>
+          <ul>
+            <li><strong>Indian Health Insurance:</strong> Buy personal Base + Super Top-Up <strong>12&ndash;15 months early at 0% GST</strong> &mdash; India has <strong>NO ACA guaranteed-issue law</strong>! Burns the 3-yr PED wait and starts the 5-yr IRDAI moratorium lock.</li>
+            <li><strong>US Home &amp; Baggage 2026:</strong> Close a US home sale <em>before</em> becoming an NRA (saves $250k/$500k Sec 121 &amp; avoids 15% FIRPTA). Baggage 2026: <strong>&#8377;75k</strong> GFA, <strong>&#8377;7.5L TR</strong> (save for port Form CBD-II!), and <strong>40g/20g weight-only</strong> gold jewelry.</li>
+            <li><strong>Months 1&ndash;3 Reality:</strong> Bootstrap CIBIL (Amex Global Transfer + FD card), convert to Indian Smart Card DL within 90 days, prep HEPA air purifiers + water softeners, check Grade 3+ Hindi/regional language school tracks, and commit to a <strong>2-Year Adjustment Pact</strong>!</li>
+          </ul>
+        </div>
+
+        <div class="accordion-bar">
+          <h3>Detailed Operational Guides</h3>
+          <button type="button" class="toggle-all-btn" data-target-group="sec7-accordions" aria-expanded="false">
+            <span class="lbl-expand">Expand all</span>
+            <span class="lbl-collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div id="sec7-accordions" class="accordion">
+          <details class="card-details" open>
+            <summary>
+              <span>Indian Health Insurance (0% GST + 3-Yr PED + 5-Yr Moratorium) &amp; Aging Parents</span>
+              <span class="summary-meta">Buy 12&ndash;15 Mos Early</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Two Massive 2024&ndash;2026 Reforms:</strong> GST on individual/family health insurance dropped from 18% to <strong>0% (Sept 22, 2025)</strong>, IRDAI capped Pre-Existing Disease (PED) waits at <strong>36 months (3 years)</strong>, and cut the contestability <strong>moratorium lock to 60 months (5 continuous years)</strong> (after 5 years, claims cannot be contested for non-disclosure except proven fraud!).</li>
+                <li><strong>Why Buy Even With Indian Corporate Cover:</strong> India has <strong>NO ACA guaranteed-issue law</strong>! Corporate cover ends the day you retire or switch jobs &mdash; waiting until your late 40s/50s means any new diagnosis (HbA1c/diabetes, BP, thyroid, cholesterol, slipped disc) triggers rejection, permanent exclusions, or a brand-new 3-year wait. Buying a personal <strong>Base (&#8377;15L&ndash;&#8377;25L) + Super Top-Up (&#8377;50L&ndash;&#8377;1Cr)</strong> early while healthy locks in IRDAI lifelong renewability! Always disclose 100% honestly.</li>
+                <li><strong>Supporting Aging Parents (4-Layer Buffer):</strong> (1) Employer group parents cover (Day-1 PED cover, no underwriting!), (2) Continuity on parents&rsquo; existing retail policy (audit room-rent caps &amp; co-pays), (3) High-deductible Super Top-Up if insurable, and (4) Dedicated liquid medical reserve for non-payables.</li>
+                <li><strong>US Medical Wrap-Up (1&ndash;3 Mos Out):</strong> Finish US physicals, dental/crowns, vision/glasses, secure a <strong>90-day Rx supply</strong> + signed doctor letters, and download all MyChart &amp; kids&rsquo; immunization records.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>US Primary Home: Sell Before Leaving vs. Rent Out (Sec 121 &amp; 15% FIRPTA Trap)</span>
+              <span class="summary-meta">Real Estate</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Section 121 Exclusion:</strong> Living in your primary home 2 of the last 5 years shelters up to <strong>$250k (single) / $500k (MFJ)</strong> of capital gains at <strong>0% US federal tax</strong>.</li>
+                <li><strong>15% FIRPTA Gross Withholding (Non-US Citizens):</strong> Selling a US house <em>after</em> becoming an NRA forces the buyer to withhold <strong>15% of the gross sale price</strong> (taking months to reclaim via Form 8288-B / 1040-NR!).</li>
+                <li><strong>Rental Friction:</strong> Loses state Homestead Exemptions (higher property taxes), requires annual US <code>Form 1040-NR (&sect;871(d) ECI)</code> + India ROR rental filings, and keeps US-situs real estate exposed to the $60k NRA US Estate Tax. <strong>Consensus:</strong> List 2&ndash;3 months pre-move and close while still a US tax resident.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>India Baggage Rules, 2026 &mdash; Complete Duty-Free Table &amp; TR Form CBD-II</span>
+              <span class="summary-meta">Customs 2026</span>
+            </summary>
+            <div class="details-body">
+              <div tabindex="0" role="region" aria-label="India Baggage Rules 2026 allowances" class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Customs Category</th>
+                      <th scope="col">2026 Duty-Free Allowance</th>
+                      <th scope="col">Key Rules &amp; Gotchas</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Used Personal Effects</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>No monetary cap</strong></td>
+                      <td data-label="Key Rules &amp; Gotchas">Genuine prior personal use; carry electronics <em>out</em> of original retail boxes.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">General Accompanied Allowance</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>&#8377;75,000</strong> / passenger</td>
+                      <td data-label="Key Rules &amp; Gotchas">Up from &#8377;50k; cannot be pooled across family members; excess taxed ~38.5%.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Laptop (Age 18+)</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>1 laptop per adult</strong></td>
+                      <td data-label="Key Rules &amp; Gotchas">Over &amp; above &#8377;75k allowance; carry in hand baggage.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Gold Jewelry (&gt;1 yr abroad)</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>40g female / 20g male</strong></td>
+                      <td data-label="Key Rules &amp; Gotchas">Strictly weight-based (old &#8377;50k/&#8377;1L caps gone!); jewelry only &mdash; <strong>0g</strong> for coins/bars/bullion!</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Transfer of Residence (3&ndash;12 mos)</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>&#8377;1.5 lakh</strong></td>
+                      <td data-label="Key Rules &amp; Gotchas">Used bona fide household &amp; personal effects.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Transfer of Residence (1&ndash;2 yrs)</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>&#8377;3 lakh</strong></td>
+                      <td data-label="Key Rules &amp; Gotchas">Used bona fide household &amp; personal effects.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Transfer of Residence (&ge;2 yrs)</th>
+                      <td data-label="2026 Duty-Free Allowance"><strong>&#8377;7.5 lakh</strong></td>
+                      <td data-label="Key Rules &amp; Gotchas">Up from &#8377;5L! Short India visits in prior 2 yrs must stay &le;180 days; flat-panel TVs &amp; certain items remain excluded/dutiable.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p><strong>CRITICAL TR PROCEDURE:</strong> If shipping unaccompanied sea/air cargo, <strong>NEVER claim Transfer of Residence at the airport!</strong> Save TR for port customs clearance via <strong>Form CBD-II</strong> (with itemized &gt;1-year ownership packing list). Use India&rsquo;s <strong>ATITHI</strong> customs app for transparent pre-arrival declarations.</p>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>Carrying Gold Jewelry &amp; Silver Pooja Items (Without Receipts!)</span>
+              <span class="summary-meta">Heirlooms &amp; Pooja</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>Gold Jewelry (&gt;1 yr abroad):</strong> Weight-based <strong>40g female / 20g male</strong> duty-free (Indian-origin OCI holders &gt;1 yr abroad also qualify; allowances <strong>cannot be pooled</strong>, and kids&rsquo; allowances are scrutinized strictly for bona fide child-sized pieces). Gold <strong>coins, bars, or biscuits get 0g duty-free</strong> &mdash; sell plain US bullion/coins before moving and rebuy in India!</li>
+                <li><strong>Silver Pooja Items &amp; Utensils (Diyas, Kalash, Plates, Idols):</strong> Modest, visibly <em>used</em> daily pooja items typically clear under used personal effects / &#8377;75k GFA, whereas heavy silver idols or multiple kg fall under <strong>Annexure-I</strong> scrutiny and require Red Channel declaration.</li>
+                <li><strong>Missing Receipts / Old Wedding Gold:</strong> Without original Indian invoices or an old Customs Export Certificate, Customs values excess gold at official CBIC tariff rates. Build proof with <strong>dated family/wedding/pooja-room photos</strong>, note Indian <strong>BIS 916 / HUID hallmarks</strong>, bring any US jewelry appraisals, carry 100% of jewelry strictly in <strong>hand luggage</strong> (never checked bags or sea cargo!), and ditch brand-new velvet boxes/tags.</li>
+                <li><strong>Excess Over Allowance (&gt;6 mos abroad):</strong> Never risk the Green Channel with heavy excess gold/silver (confiscation + steep fines!). Declare transparently at the <strong>Red Channel</strong> (or via <strong>ATITHI</strong>) &mdash; eligible returning Indian-origin passengers (&gt;6 mos abroad) can legally clear up to <strong>1 kg gold / 10 kg silver</strong> by paying concessional customs duty in <strong>convertible foreign currency (USD)</strong>!</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>US &rarr; South India Shopping &amp; Leave-Behind Guide (110V Traps, Apple eSIM &amp; Hidden Gems)</span>
+              <span class="summary-meta">Save &#8377;2L&ndash;&#8377;4L+</span>
+            </summary>
+            <div class="details-body">
+              <div class="vs-grid">
+                <div class="vs-card good-card">
+                  <div class="vs-card-title"><span>&#9989; High-ROI Buys in the US</span></div>
+                  <ul class="vs-list">
+                    <li><strong>Apple Ecosystem (Unbox Before Flying!):</strong> iPhone Pro/Pro Max (&#8377;25k&ndash;&#8377;45k cheaper!), MacBooks, iPads, Watch, AirPods. Buy <strong>factory-unlocked ONLY directly from Apple.com / Apple Store</strong> (avoid Best Buy/Walmart Reseller Flex locks!). US eSIM-only works great on Jio/Airtel 5G (expect a <strong>24-hr SMS/OTP block</strong> after physical&rarr;eSIM swap!). Standard 1-yr warranty &amp; AppleCare+ work in India (skip US Theft &amp; Loss).</li>
+                    <li><strong>Audio, Networking &amp; Gaming:</strong> Sony/Bose ANC, Ubiquiti UniFi gear, NAS/NVMe SSDs, cameras/lenses, GoPro, PS5/Switch/Steam Deck, Kindle. <em>(🚫 NEVER bring a DJI drone &mdash; restricted/confiscated without DGCA clearance! US Samsung/Pixel warranties aren&rsquo;t honored in India.)</em></li>
+                    <li><strong>Non-Electric Kitchen:</strong> Lodge/Le Creuset cast iron (crispy dosas!), All-Clad/Made In tri-ply pans, OXO tools, Pyrex, Hydro Flask/Yeti insulated bottles &amp; lunchboxes.</li>
+                    <li><strong>Cult-Favorite Personal Care &amp; Kids:</strong> <strong>Oral-B Glide / Reach / Cocofloss</strong> (#1 most-missed!), USB-C Waterpik/brush heads, authentic CeraVe/Cetaphil/La Roche-Posay/EltaMD, designer perfumes, USP/NSF vitamins (Thorne, Nordic Naturals), <strong>Hoka/Brooks/On Cloud/ASICS</strong> shoes (esp. Wide 2E/4E!), rackets, prescription glasses, <strong>LEGO sets</strong> (30&ndash;50% cheaper!), ergonomic school backpacks.</li>
+                  </ul>
+                </div>
+
+                <div class="vs-card danger-card">
+                  <div class="vs-card-title"><span>&#128683; Leave Behind / Buy 230V Locally</span></div>
+                  <ul class="vs-list">
+                    <li><strong>ALL 110V / 60Hz Motors &amp; Heaters:</strong> Instant Pot, Air Fryer, Vitamix, KitchenAid Mixer, Espresso Machine, Microwave, US TVs (excluded from TR + 38.5% duty!), bulky furniture.</li>
+                    <li><strong>Dyson 120V Fry Trap:</strong> US <strong>Dyson Airwrap / Supersonic</strong> hair tools &amp; US cordless vacuums are notoriously 120V-only and fry instantly in India!</li>
+                    <li><strong>Buy Better 230V Staples in India:</strong> <strong>Tabletop Wet Grinder</strong> (Ultra/Elgi/Premier for idli/dosa batter), <strong>Heavy-Duty Indian Mixie</strong> (Preethi/Sujata for masala/chutney), 230V Instant Pot, induction cooktop, dishwasher &amp; heat-pump dryer.</li>
+                    <li><strong>Winter &amp; Bedding Catch:</strong> Donate 90% of snow coats if moving to South India (keep 1 packable down jacket + 1&ndash;2 hoodies/person). US King sheets (<code>76"&times;80"</code>) &ne; Indian King (<code>72"&times;78"</code>/<code>72"&times;72"</code>) &mdash; check mattress dimensions first!</li>
+                  </ul>
+                </div>
+              </div>
+              <p><strong>US Vehicles:</strong> Sell 1&ndash;2 weeks before flying (CarMax/Carvana/private), file DMV Release of Liability, return plates where required, cancel toll tags, and cancel auto insurance <em>after</em> title transfer.</p>
+            </div>
+          </details>
+
+          <details class="card-details">
+            <summary>
+              <span>Schools (2nd-Language Reality), Unvested RSUs, First 90 Days in India &amp; Legal Binder</span>
+              <span class="summary-meta">Ground Reality</span>
+            </summary>
+            <div class="details-body">
+              <ul>
+                <li><strong>School Admissions &amp; 2nd/3rd Language Trap:</strong> Apply 6&ndash;8 months ahead for IB/IGCSE (June&ndash;Aug term; CBSE/ICSE starts Apr). <strong>Crucial for US-raised kids (Grade 3+):</strong> They rarely struggle with English/Math &mdash; they hit a wall on <strong>Hindi / regional language writing &amp; exams</strong> in CBSE/ICSE! Confirm IB/IGCSE beginner/foreign-language options or start light tutoring before moving.</li>
+                <li><strong>Unvested US RSUs &amp; Late-Night IST Calls:</strong> US-granted RSUs vesting in India use <strong>grant-to-vest workday apportionment</strong> (watch CA/NY state clawbacks; reconcile dual withholding via Form 1040-NR + Form 67; verify RNOR US-workday treatment with your CPA!). Screen India roles carefully to avoid nightly 8:30&ndash;11:30 PM IST sync burnout.</li>
+                <li><strong>First 30&ndash;90 Days Operational Sprint:</strong>
+                  <ul>
+                    <li><strong>Bootstrap Indian CIBIL Score:</strong> Trigger <strong>Amex Global Transfer</strong> + a small <strong>FD-backed secured credit card</strong> in Month 1 to hit 760+ within 6 months.</li>
+                    <li><strong>Indian Smart Card DL Within 90 Days:</strong> An AAA IDP is valid max 1 year (lapsing voids car insurance!). Convert/renew via <strong>Sarathi Parivahan</strong> early; add <strong>Zero-Dep + Engine/Hydrostatic Lock (monsoon flood!) + Return-to-Invoice</strong> + <strong>FASTag</strong> on new cars.</li>
+                    <li><strong>NRI &rarr; Resident KYC Freeze + DigiLocker:</strong> Expect a 3&ndash;6 week KRA freeze on Demat/MF conversions &mdash; start in Month 1! Load Aadhaar, PAN, DL, RC &amp; insurance into <strong>DigiLocker &amp; mParivahan</strong>.</li>
+                    <li><strong>US B1/B2 Visas (Non-US Citizens):</strong> Apply early once settled in India (consulate wait times can run 6&ndash;12+ months; US Global Entry tied to work visas expires on exit!).</li>
+                    <li><strong>Health Environment, Domestic Help &amp; 2-Year Pact:</strong> Plan for a normal 2&ndash;4 month gut/viral/dust immunity wave (use <strong>HEPA air purifiers</strong> + <strong>water softeners/RO</strong> + pick a local pediatrician in Week 1). Run <strong>police verification + Aadhaar copy</strong> for live-in staff/drivers with clear weekly-off &amp; festival-bonus rules. Align as a couple on extended-family boundaries &amp; commit upfront to a calm <strong>2-Year Adjustment Pact (<em>Dil vs. Dimaag</em>)</strong> to weather the common Months 6&ndash;18 honeymoon dip!</li>
+                  </ul>
+                </li>
+                <li><strong>Carry-On Master Binder (NEVER Check!) + Dual Wills:</strong> Passports (&ge;1 yr), OCI, <strong>Secretary of State Apostilled</strong> US birth/marriage certs, PAN/Aadhaar, 7 yrs US tax returns/W-2s/transcripts, all I-797/I-94/I-140 notices (preserves cap-exempt H-1B!), degrees &amp; experience letters, US DL + AAA IDP, hardware 2FA keys, and <strong>separate US &amp; Indian Wills</strong> (explicit guardianship/trustee for US-citizen minors!).</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 8: TOP 15 REDDIT GOTCHAS (INTERACTIVE CHECKLIST)
+           ================================================================== -->
+      <section id="sec-8" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 08 &bull; Interactive Safety Checklist</div>
+          <h2>Top 15 &ldquo;Wish We Knew Before Returning to India&rdquo; Gotchas</h2>
+          <p class="chapter-subtitle">Check off each mistake as you safeguard against it &mdash; progress saves automatically in your browser.</p>
+        </div>
+
+        <div class="checklist-header">
+          <div class="checklist-progress-wrap">
+            <strong id="checklist-counter" style="font-size:0.88rem;">0 of 19 reviewed (0%)</strong>
+            <div class="checklist-meter" aria-hidden="true">
+              <div id="checklist-meter-fill" class="checklist-meter-fill"></div>
+            </div>
+          </div>
+          <button type="button" id="reset-checklist" class="toggle-all-btn">Reset checklist</button>
+        </div>
+
+        <ul class="checklist-list">
+          <li><label class="check-item"><input type="checkbox" data-check-id="g1"><span class="check-body"><span class="check-title">1. Porting your US phone number AFTER landing in India:</span> Tello requires initial US cellular tower activation &mdash; port 6&ndash;8 weeks early, set E911, and run the <strong>Airplane Mode + Wi-Fi OTP test</strong> on US soil!</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g2"><span class="check-body"><span class="check-title">2. Relying solely on Google Voice or Google Fi for US bank 2FA:</span> Banks block VoIP (Google Voice) and Google Fi suspends roaming after ~90 days abroad.</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g3"><span class="check-body"><span class="check-title">3. Assuming Schwab Bank Checking or Fidelity CMA will stay open in India:</span> Both close/restrict on permanent Indian residency &mdash; keep Chase/BofA/SDFCU instead.</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g4"><span class="check-body"><span class="check-title">4. Leaving investments in Robinhood, Vanguard retail, Webull, or Robo-Advisors:</span> All force foreign-resident closures &mdash; <strong>ACATS transfer in-kind</strong> (0% tax) while still in the US!</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g5"><span class="check-body"><span class="check-title">5. Using a CMRA Virtual Mailbox for Chase / Capital One / Amex:</span> Automated USPS CMRA flags trigger Patriot Act freezes &mdash; use a trusted family/friend US residential address.</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g6"><span class="check-body"><span class="check-title">6. Executing the RNOR Capital Gains Reset in the departure calendar year:</span> Wait until <strong>Jan 1 of your first full NRA calendar year</strong> with <code>Form W-8BEN</code> active (0% US + 0% India tax, zero 1099-B/Dual-Status mess!).</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g7"><span class="check-body"><span class="check-title">7. Ignoring the $60,000 US Estate Tax cliff (Indian Citizens / NRAs):</span> Up to 40% tax above $60k on US-situs ETFs/stocks &mdash; shift via <strong>IBKR Ireland Accumulating UCITS ETFs</strong> (<code>VWRA</code>/<code>CSPX</code>) during RNOR (non-US persons ONLY!).</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g8"><span class="check-body"><span class="check-title">8. Buying Indian Mutual Funds / ETFs / ULIPs / SSY in a US Citizen or GC Holder&rsquo;s name:</span> Triggers punitive IRS <strong>PFIC</strong> taxation (Form 8621 + 50&ndash;60% effective tax!).</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g9"><span class="check-body"><span class="check-title">9. Confusing FEMA &ldquo;Intent to Reside&rdquo; with the 182-day tax rule:</span> FEMA makes you Resident on <strong>Day 1</strong> (convert NRE/NRO promptly!), while <strong>FEMA Section 6(4)</strong> protects existing US assets indefinitely.</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g10"><span class="check-body"><span class="check-title">10. Waiting until landing in India to buy personal Indian Health Insurance:</span> Buy 12&ndash;15 months early at <strong>0% GST</strong> while healthy to lock lifelong renewability, burn the 3-yr PED wait, and start the 5-yr moratorium clock.</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g11"><span class="check-body"><span class="check-title">11. Missing Section 158 / Form 40 (formerly Sec 89A / Form 10-EE) or Schedule FA upon ROR:</span> File Form 40 in your first ROR year to defer Indian tax on US 401(k)/Traditional IRAs, and disclose <em>every</em> foreign asset on Schedule FA (Black Money Act penalties!).</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g12"><span class="check-body"><span class="check-title">12. Selling a US home AFTER becoming an NRA:</span> Triggers <strong>15% FIRPTA gross withholding</strong> &mdash; close before departure while still a US tax resident!</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g13"><span class="check-body"><span class="check-title">13. Triggering the 1% US OBBBA Remittance Tax unnecessarily:</span> Always fund USD&rarr;INR wires/Wise/Remitly digitally from a <strong>US bank account or US card</strong> (0% exempt!).</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g14"><span class="check-body"><span class="check-title">14. Claiming Transfer of Residence (TR) at the airport when shipping cargo:</span> Save your &#8377;7.5L TR allowance for port clearance (<code>Form CBD-II</code>)!</span></label></li>
+          <li><label class="check-item"><input type="checkbox" data-check-id="g15"><span class="check-body"><span class="check-title">15. Over-shipping furniture &amp; 110V appliances &mdash; or rushing to buy property on Day 1:</span> Sell bulky furniture and 110V/60Hz appliances (including 120V US Dyson gear!) in the US; if you don&rsquo;t already own a home in India, rent for 1&ndash;2 years first to test commute, schools, and communities!</span></label></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Return to India (R2I) &mdash; Complete 2026 Playbook</strong><br>
+        <span>Educational planning reference only. Always verify residency day counts, immigration status, and cross-border tax filings with a dual-qualified US&ndash;India CPA / Chartered Accountant.</span>
+      </div>
+      <div>
+        <a href="10-shareable-r2i-guide-for-friends.md">Read Plain Markdown</a>
+        &nbsp;&middot;&nbsp;
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

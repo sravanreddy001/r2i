@@ -1,0 +1,13 @@
+# STRICT PRIVACY — NEVER COMMIT OR PUSH PERSONAL DOCS, PASSPORTS, OR PHOTOS!
+private/
+/private/
+/private/**
+*.pdf
+*passport*
+*Passport*
+*oci_photo*
+*OCI*
+.DS_Store
+Thumbs.db
+*.env
+.env*
