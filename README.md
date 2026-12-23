@@ -18,7 +18,7 @@ An interactive, thoroughly researched **United States → India** permanent relo
 5. **Cross-Border Taxes, RNOR, 401(k)/HSA & Mixed-Citizenship Rules** — India's *Income-tax Act, 2025* (**Section 158 / Form 40**), **HSA zero-tax receipt extraction**, 40-credit US Social Security, Green Card 2026 Exit Tax thresholds, and **US-citizen child accounts** (`Trump Account §530A`, `529`, `UTMA` vs. Parent-Owned arbitrage).
 6. **Passive Income-Generating Investments in India** — SWPs, Arbitrage/T-Bills, REITs/InvITs, Fixed Income/SCSS, Offshore ETFs, and PFIC-safe direct equities.
 7. **Healthcare, Housing, 2026 Baggage Rules, Gold/Silver & First 90 Days** — 0% GST Indian health insurance, IRDAI 3-yr PED & 5-yr moratorium lock, **Baggage Rules 2026** (`₹75k` GFA, `₹7.5L` TR, `40g/20g` weight-based gold, silver pooja items without receipts), US → South India shopping guide, Indian CIBIL bootstrap, DL conversion, and family transition realities.
-8. **Top 15 Reddit Gotchas** — Interactive checklist to avoid the most expensive R2I mistakes.
+8. **Top 15 R2I Gotchas** — Interactive checklist to avoid the most expensive relocation mistakes, each paired with a curated Reddit or YouTube deep-dive.
 9. **US vs. India Reality Check (by Age Decade)** — Interactive 2D diverging balance-scale visual showing how daily life, education, air quality, civic sense, healthcare, investments & jobs re-rank across your **30's, 40's, 50's, and 60's+**.
 
 ---

@@ -1360,13 +1360,63 @@ details:not([open])::details-content {
 }
 
 .check-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.42rem;
   font-size: 0.92rem;
   color: var(--ink-secondary);
+}
+
+.check-label {
+  cursor: pointer;
 }
 
 .check-title {
   font-weight: 700;
   color: var(--ink-primary);
+}
+
+.ref-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.62rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.ref-chip.ref-reddit {
+  background: var(--saffron-soft);
+  border-color: color-mix(in srgb, var(--saffron) 28%, transparent);
+  color: var(--saffron);
+}
+
+.ref-chip.ref-reddit:hover {
+  border-color: var(--saffron);
+  background: color-mix(in srgb, var(--saffron) 18%, var(--bg-surface));
+}
+
+.ref-chip.ref-yt {
+  background: var(--danger-soft);
+  border-color: color-mix(in srgb, var(--danger) 28%, transparent);
+  color: var(--danger);
+}
+
+.ref-chip.ref-yt:hover {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 18%, var(--bg-surface));
+}
+
+.ref-chip:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* Search Highlight */
