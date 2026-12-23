@@ -104,6 +104,7 @@
           <a href="#sec-6"><span class="toc-num">06</span> Passive Income in India</a>
           <a href="#sec-7"><span class="toc-num">07</span> Health, Baggage, Gold &amp; Life</a>
           <a href="#sec-8"><span class="toc-num">08</span> Top 15 Reddit Gotchas</a>
+          <a href="#sec-9"><span class="toc-num">09</span> US vs. India Reality Check</a>
         </nav>
       </div>
     </div>
@@ -176,6 +177,7 @@
         <a href="#sec-6"><span class="toc-num">06</span> Passive Income in India</a>
         <a href="#sec-7"><span class="toc-num">07</span> Health, Baggage, Gold &amp; Life</a>
         <a href="#sec-8"><span class="toc-num">08</span> Top 15 Reddit Gotchas</a>
+        <a href="#sec-9"><span class="toc-num">09</span> US vs. India Reality Check</a>
       </nav>
 
       <div class="toc-tools">
@@ -1172,6 +1174,111 @@
           <li><label class="check-item"><input type="checkbox" data-check-id="g14"><span class="check-body"><span class="check-title">14. Claiming Transfer of Residence (TR) at the airport when shipping cargo:</span> Save your &#8377;7.5L TR allowance for port clearance (<code>Form CBD-II</code>)!</span></label></li>
           <li><label class="check-item"><input type="checkbox" data-check-id="g15"><span class="check-body"><span class="check-title">15. Over-shipping furniture &amp; 110V appliances &mdash; or rushing to buy property on Day 1:</span> Sell bulky furniture and 110V/60Hz appliances (including 120V US Dyson gear!) in the US; if you don&rsquo;t already own a home in India, rent for 1&ndash;2 years first to test commute, schools, and communities!</span></label></li>
         </ul>
+      </section>
+
+      <!-- ==================================================================
+           CHAPTER 9: US VS. INDIA REALITY TRADEOFF VISUAL (2D: EDGE x AGE)
+           ================================================================== -->
+      <section id="sec-9" class="chapter" tabindex="-1">
+        <div class="chapter-header">
+          <div class="chapter-kicker">Chapter 09 &bull; Honest Expectations</div>
+          <h2>US vs. India Reality Check &mdash; Tradeoffs by Age &amp; Life Stage</h2>
+          <p class="chapter-subtitle">Every move trades one set of comforts for another &mdash; and what matters most changes dramatically as you age. Pick a decade below to see priorities re-rank and the US &harr; India balance shift.</p>
+        </div>
+
+        <div class="tradeoff-shell">
+          <div class="age-picker-wrap">
+            <div class="age-picker-head">
+              <span class="age-picker-label">2nd Dimension &bull; Select Your Age / Life Stage</span>
+              <button type="button" class="pill-btn age-reset-btn" data-tradeoff-age="all" aria-pressed="false">All Ages (Equal Weight)</button>
+            </div>
+            <div class="age-grid" role="group" aria-label="Filter priorities by age decade">
+              <button type="button" class="age-card" data-tradeoff-age="30s" aria-pressed="false">
+                <span class="age-card-top">
+                  <strong class="age-decade">30&rsquo;s</strong>
+                  <span class="age-tilt tilt-us">Tilts US</span>
+                </span>
+                <span class="age-stage">Career &amp; Young Kids</span>
+              </button>
+              <button type="button" class="age-card" data-tradeoff-age="40s" aria-pressed="true">
+                <span class="age-card-top">
+                  <strong class="age-decade">40&rsquo;s</strong>
+                  <span class="age-tilt tilt-mid">Inflection</span>
+                </span>
+                <span class="age-stage">Schooling &amp; Parents</span>
+              </button>
+              <button type="button" class="age-card" data-tradeoff-age="50s" aria-pressed="false">
+                <span class="age-card-top">
+                  <strong class="age-decade">50&rsquo;s</strong>
+                  <span class="age-tilt tilt-in">Tilts India</span>
+                </span>
+                <span class="age-stage">Empty Nest &amp; Health</span>
+              </button>
+              <button type="button" class="age-card" data-tradeoff-age="60s" aria-pressed="false">
+                <span class="age-card-top">
+                  <strong class="age-decade">60&rsquo;s+</strong>
+                  <span class="age-tilt tilt-in-strong">India Edge</span>
+                </span>
+                <span class="age-stage">Retirement &amp; Care</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="age-summary-bar" class="age-summary-bar" aria-live="polite">
+            <div class="age-summary-copy">
+              <strong id="age-summary-title">40&rsquo;s &mdash; The Inflection Decade</strong>
+              <p id="age-summary-text">K&ndash;12 private school costs &amp; air quality pull toward the US, while aging parents &amp; daily household help pull just as hard toward India.</p>
+            </div>
+            <div class="age-meter-wrap" aria-hidden="true">
+              <div class="age-meter-labels">
+                <span>US Tilt</span>
+                <span id="age-meter-verdict" class="age-meter-verdict">Close Call</span>
+                <span>India Tilt</span>
+              </div>
+              <div class="age-meter-track">
+                <span class="age-meter-center"></span>
+                <span id="age-meter-fill" class="age-meter-fill"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tradeoff-toolbar">
+            <div class="tradeoff-filters" role="group" aria-label="Filter tradeoff categories">
+              <button type="button" class="pill-btn tradeoff-filter" data-tradeoff-cat="all" aria-pressed="true">All (10)</button>
+              <button type="button" class="pill-btn tradeoff-filter" data-tradeoff-cat="life" aria-pressed="false">Daily Life</button>
+              <button type="button" class="pill-btn tradeoff-filter" data-tradeoff-cat="money" aria-pressed="false">Money &amp; Career</button>
+            </div>
+            <div class="tradeoff-controls-right">
+              <button type="button" id="tradeoff-sort-toggle" class="toggle-all-btn" aria-pressed="true">Sorted: Priority First</button>
+              <div class="tradeoff-legend">
+                <span class="legend-item"><span class="legend-swatch swatch-us"></span> US Edge</span>
+                <span class="legend-item"><span class="legend-swatch swatch-in"></span> India Edge</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tradeoff-axis">
+            <span>Dimension <span class="axis-hint">(click row)</span></span>
+            <span id="tradeoff-weight-col-head" class="axis-weight">Priority in 40&rsquo;s</span>
+            <div class="tradeoff-axis-cols">
+              <span class="axis-left">&larr; US Edge</span>
+              <span class="axis-mid">Middle Ground</span>
+              <span class="axis-right">India Edge &rarr;</span>
+            </div>
+          </div>
+
+          <div id="tradeoff-bars" class="tradeoff-bars"></div>
+
+          <div id="tradeoff-detail" class="tradeoff-detail" aria-live="polite">
+            <div class="tradeoff-detail-head">
+              <strong id="tradeoff-detail-title">Personal Services &amp; Help</strong>
+              <span id="tradeoff-detail-badge" class="badge good">Huge India Win</span>
+              <span id="tradeoff-detail-weight" class="badge teal">Critical in 40&rsquo;s</span>
+            </div>
+            <p id="tradeoff-detail-note">Full-time maids, cooks, drivers, 10-min grocery delivery &amp; home lab pickups cost a fraction of US prices &mdash; freeing 15&ndash;20 hours/week.</p>
+            <p id="tradeoff-detail-age-note" class="tradeoff-age-lens"></p>
+          </div>
+        </div>
       </section>
     </main>
   </div>
