@@ -252,6 +252,7 @@ h1, h2, h3, h4 {
 .search-box {
   position: relative;
   flex: 1 1 auto;
+  min-inline-size: 0;
   max-inline-size: 24rem;
   margin-inline-start: auto;
 }
@@ -534,7 +535,7 @@ h1, h2, h3, h4 {
 .pill-btn[aria-pressed="true"] {
   background: var(--accent);
   border-color: var(--accent);
-  color: #ffffff;
+  color: light-dark(#ffffff, #0a1413);
   box-shadow: var(--shadow-sm);
 }
 
@@ -1512,10 +1513,22 @@ mark.search-hit {
 }
 
 @media (max-width: 640px) {
+  .header-inner {
+    gap: 0.45rem;
+    padding-inline: 0.65rem;
+  }
+  .brand-year,
   .search-kbd,
   .progress-pill .progress-text-full,
   .profile-hint {
     display: none;
+  }
+  .search-box input {
+    padding-inline: 2.05rem 1.85rem;
+    font-size: 0.84rem;
+  }
+  .search-icon {
+    inset-inline-start: 0.7rem;
   }
   .details-body {
     padding-inline-start: 1.1rem;
